@@ -1,0 +1,5 @@
+D:\учёба\ОПП\LibraryManagement\obj\Debug\net9.0\LibraryManagement.csproj.AssemblyReference.cache
+D:\учёба\ОПП\LibraryManagement\obj\Debug\net9.0\LibraryManagement.GeneratedMSBuildEditorConfig.editorconfig
+D:\учёба\ОПП\LibraryManagement\obj\Debug\net9.0\LibraryManagement.AssemblyInfoInputs.cache
+D:\учёба\ОПП\LibraryManagement\obj\Debug\net9.0\LibraryManagement.AssemblyInfo.cs
+D:\учёба\ОПП\LibraryManagement\obj\Debug\net9.0\LibraryManagement.csproj.CoreCompileInputs.cache
